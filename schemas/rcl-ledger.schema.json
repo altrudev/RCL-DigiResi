@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://altru.dev/schemas/rcl-ledger-0.2.json",
+  "title": "Resilience Capability Ledger",
+  "type": "object",
+  "required": ["schemaVersion", "ledgerId", "capabilities"],
+  "properties": {
+    "schemaVersion": {"const":"rcl-0.2"},
+    "ledgerId": {"type":"string", "pattern":"^[a-z0-9][a-z0-9._:-]{1,127}$"},
+    "capabilities": {
+      "type":"array",
+      "minItems":1,
+      "items": {
+        "type":"object",
+        "required":["id","name","purpose","criticality","disclosure","publicSummary","publicDependencyClasses","dependencies","operatingModes","authorities"],
+        "properties": {
+          "id":{"type":"string"},
+          "name":{"type":"string","minLength":1},
+          "purpose":{"type":"string","minLength":1},
+          "criticality":{"enum":["critical","high","medium","low"]},
+          "disclosure":{"enum":["public","community","protected"]},
+          "publicSummary":{"type":"boolean"},
+          "publicDependencyClasses":{"type":"array","items":{"type":"string"}},
+          "dependencies":{"type":"array"},
+          "operatingModes":{"type":"array","minItems":1,"items":{"type":"string"}},
+          "authorities":{"type":"array","minItems":1}
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "rcl-release-manifest-0.2",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "ce291cbef5157881cc62643989a703a7143f1d7a5312c1ade2165cf90f7351c7",
+      "bytes": 58
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "4cc2acb26767fe2ddfcacf13ccf0ff3cbc2e1d343e5b2ce8ae34db7ca91ac562",
+      "bytes": 792
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "150695e43dd529ab6c814360d18a343aac96baed92ea8c33347823574ca456ba",
+      "bytes": 672
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "0d7a0825826c884b1787f67ca4759b4d7dc084c265534f47c4d32728e7492369",
+      "bytes": 1079
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "9bf119714bc8967e8458a08f72eba6f13ef77c9aadfbb16a5ba6b7d5fcc19e9d",
+      "bytes": 442
+    },
+    {
+      "path": "README.md",
+      "sha256": "991288006e8492b5d28be3f6a4a2099fe3651ac682bb74666f6578c68d3a3dc7",
+      "bytes": 3091
+    },
+    {
+      "path": "REPOSITORY.md",
+      "sha256": "4f412e0e11237ba354c1c4cb4057cdb6cd503ec33156250d4c4c21bf5325554a",
+      "bytes": 930
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "a5cfe155ce89292448f2ae3f3a1b262ffa16b704f15569f9576fdcc3508d9316",
+      "bytes": 673
+    },
+    {
+      "path": "adapters/digiresi-handbook.mjs",
+      "sha256": "976d97909949f56d9d89a2bb32b7d5e161bc60f899f35696a1b4ddcd2897d329",
+      "bytes": 533
+    },
+    {
+      "path": "adapters/web-resilience-test.mjs",
+      "sha256": "a02005c44454e465d7f9f0683b30a7e1d2101e43c7953654dd24429c2a5b4250",
+      "bytes": 714
+    },
+    {
+      "path": "ddc/work-order.json",
+      "sha256": "6f49fbed9a8de73560df8ec0bcc96261b91278a9d59be495eaaae1e9b76d033f",
+      "bytes": 1253
+    },
+    {
+      "path": "dist/demo-result-bundle.json",
+      "sha256": "12e33c5bddb7923c69e0a92ed6eae778bb13821b7735864d0eae0ee14df3901a",
+      "bytes": 1630
+    },
+    {
+      "path": "dist/public-ledger.json",
+      "sha256": "3dd293aa63f9adc0ac4f64fe6d4274fdf3a2305917eb2d70bb689f9009660481",
+      "bytes": 3968
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "cacf81f7be98a4c8931c9feff9f9d31fffc4e49e0bf19c9fda0ebb022cc045db",
+      "bytes": 2262
+    },
+    {
+      "path": "docs/DDC-MAPPING.md",
+      "sha256": "a1810621e17a8359ef235daa1a67c5fc9b39c0197aa79a80baf32842e8bd3e46",
+      "bytes": 1417
+    },
+    {
+      "path": "docs/G0V-INTEGRATION.md",
+      "sha256": "41593863277e81e59061ca03e65f09ab4a2bdf6de22c10c44b8de66ed0814175",
+      "bytes": 1135
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "sha256": "811f579dc3f16c3cae8b5294255fb368b3bfe1b234deca862b0189feb0ca2883",
+      "bytes": 1148
+    },
+    {
+      "path": "docs/THREAT-MODEL.md",
+      "sha256": "00ad3a329aa21fc092b48510c3a0455da1a7135830f09b299b9dcbe4bb4ccb8b",
+      "bytes": 1814
+    },
+    {
+      "path": "docs/UPSTREAM-STATUS.md",
+      "sha256": "f7cdd792dae3c89f13dfd12507b53bfc0de95ba1253fcee30320f5536947c541",
+      "bytes": 1155
+    },
+    {
+      "path": "examples/audit-chain.jsonl",
+      "sha256": "1cacbd7dd542209368e13dbfc23fb741c7c1d9e26818462998afe01048eb6595",
+      "bytes": 657
+    },
+    {
+      "path": "examples/drill-international-loss.json",
+      "sha256": "c3a89c31deabd5e6435ee2aba51d8d797c67dc5efa20aaed99af3365ace5092d",
+      "bytes": 887
+    },
+    {
+      "path": "examples/evidence/web-service-probe.txt",
+      "sha256": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+      "bytes": 249
+    },
+    {
+      "path": "examples/ledger.json",
+      "sha256": "933fa6426fcf9b4647d1ec6e0de3d11f3b37e8acace29e89ba3a076a50d93100",
+      "bytes": 8757
+    },
+    {
+      "path": "package.json",
+      "sha256": "3b3c7d6a13c661f7fa5e7b8790a9d837c4eb27df0f7bf93c63177ee3110c57fc",
+      "bytes": 1203
+    },
+    {
+      "path": "reports/DDC-AUDIT.md",
+      "sha256": "06d6cfbd9a47cfba54349566d9e86afb7f2579736a58f6dd458a3aff93241305",
+      "bytes": 2028
+    },
+    {
+      "path": "reports/ddc-audit.json",
+      "sha256": "31f28664236b8716aac63152683be8a84bcb0f4f33d08d56ec4364c9cf58f64b",
+      "bytes": 3741
+    },
+    {
+      "path": "schemas/rcl-drill.schema.json",
+      "sha256": "7525773e089c9e474cd21451a83b134c2fff7ff9cae17f04f48c67b9d694582a",
+      "bytes": 608
+    },
+    {
+      "path": "schemas/rcl-ledger.schema.json",
+      "sha256": "c82f2f7a4e48d46fd9a7156cd910d9d1cba69b551f41466304bff6ae4215eb46",
+      "bytes": 1315
+    },
+    {
+      "path": "src/audit-chain.mjs",
+      "sha256": "8a0f1c2c8d13947e1c8dce1be9b1c66af813d4cb302daac10290051715e68db9",
+      "bytes": 879
+    },
+    {
+      "path": "src/canonical.mjs",
+      "sha256": "935904a8581135b178ca6f24b57ae2f74ff726a0040ddd8b5ceb2514fb39603f",
+      "bytes": 413
+    },
+    {
+      "path": "src/cli.mjs",
+      "sha256": "088b222141c782f4636411025c86a1ce6c0ef5544c1cf6666b7341e13e1931a9",
+      "bytes": 2723
+    },
+    {
+      "path": "src/ddc-audit.mjs",
+      "sha256": "3314d76db2a4ffffc0e95f8deb2ecaf408262164a6eff060fd1db2bdbd9daea7",
+      "bytes": 11922
+    },
+    {
+      "path": "src/evaluate.mjs",
+      "sha256": "e58823dea70fcd0deed0f2d6dc8afe9c38fff082c0316b5007cb2c6e6fc12871",
+      "bytes": 2401
+    },
+    {
+      "path": "src/evidence.mjs",
+      "sha256": "0d79b3fbc60a036009beb9220a282bb164fd507919bf08aab021e6573ec8d5a4",
+      "bytes": 2033
+    },
+    {
+      "path": "src/hash.mjs",
+      "sha256": "95b6c3a472ee80dbb7d75a3850915444648663214d4d00ecdbbe1e67d8860d37",
+      "bytes": 455
+    },
+    {
+      "path": "src/policy.mjs",
+      "sha256": "4c1ffcc97baf1f9775d99b5b13329343f3eefd1e3f49a57b0f0af0e4991d88b2",
+      "bytes": 1254
+    },
+    {
+      "path": "src/release.mjs",
+      "sha256": "dd3bca36e6a6316d8827257ae44fa9b2e2413915b22f2df0d2fb7dfc9b4b4a92",
+      "bytes": 1727
+    },
+    {
+      "path": "src/result-bundle.mjs",
+      "sha256": "aa5d792ddeade57e9583cd450965c8d55f1e0a9f5306697b9a57a435fd216ecd",
+      "bytes": 524
+    },
+    {
+      "path": "src/validate.mjs",
+      "sha256": "8b43c10669c050420db4d50b4e879dbfcd35713e710a61148f57754f35e86c5e",
+      "bytes": 4411
+    },
+    {
+      "path": "tests/rcl.test.mjs",
+      "sha256": "1a0e4c578175d1c9110229303993f8716f1bc627ab45937dc4c4efc53aa439cd",
+      "bytes": 6126
+    }
+  ]
+}

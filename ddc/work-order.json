@@ -1,0 +1,22 @@
+{
+  "schemaVersion":"rcl-ddc-work-order-0.2",
+  "need":"Advance an independent offline-first governed resilience capability and drill ledger that can interoperate with DigiResiThon-style projects without assuming upstream authority or affiliation.",
+  "authority":{
+    "owner":"local maintainer",
+    "scope":["develop-independent-tool","run-local-tests","create-audit-report","prepare-repository"],
+    "excludes":["modify-g0v-systems","claim-upstream-endorsement","claim-political-alignment","publish-sensitive-topology","claim-real-world-drill-success"]
+  },
+  "successCriteria":[
+    "ledger and drill validate locally without network access",
+    "unauthorized drill assertions fail closed",
+    "unverified evidence cannot yield an admissible resilience verdict",
+    "protected capability existence is hidden unless public summary is explicitly authorized",
+    "evidence traversal and symlink escape fail closed",
+    "evidence tampering is detectable",
+    "audit history tampering is detectable",
+    "scanner and handbook imports remain evidence/reference-only",
+    "result bundles are content-addressed and deterministic",
+    "upstream affiliation and political stance are not inferred",
+    "test and DDC compatibility gates pass"
+  ]
+}

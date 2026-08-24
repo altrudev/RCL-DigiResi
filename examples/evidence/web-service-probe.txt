@@ -1,0 +1,4 @@
+RCL demo evidence
+Scenario: international connectivity unavailable; domestic connectivity retained.
+Observed local web service state: available.
+This file is synthetic demonstration evidence, not a claim about any real g0v or Taiwan infrastructure.

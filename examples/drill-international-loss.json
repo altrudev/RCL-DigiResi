@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "rcl-drill-0.2",
+  "drillId": "drill.demo.international-loss.001",
+  "capabilityId": "web.local-service",
+  "scenario": "international-connectivity-unavailable",
+  "observedAt": "2026-08-23T00:00:00Z",
+  "authority": {
+    "authorityId": "role.drill-lead",
+    "scope": "record-drill-result"
+  },
+  "transitions": [
+    {
+      "from": "normal",
+      "event": "international-link-loss",
+      "expectedState": "available",
+      "observedState": "available"
+    },
+    {
+      "from": "available",
+      "event": "foreign-auth-dependency-blocked",
+      "expectedState": "degraded",
+      "observedState": "degraded"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev.demo.web-probe",
+      "path": "examples/evidence/web-service-probe.txt",
+      "sha256": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+      "disclosure": "public"
+    }
+  ]
+}

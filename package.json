@@ -1,0 +1,22 @@
+{
+  "name": "resilience-capability-ledger",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Offline-first governed resilience capability, drill, evidence, and disclosure ledger.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "gate": "node --check src/*.mjs && node --check adapters/*.mjs && node --test tests/*.test.mjs && node src/cli.mjs validate examples/ledger.json && node src/cli.mjs validate-drill examples/ledger.json examples/drill-international-loss.json && node src/cli.mjs verify-chain examples/audit-chain.jsonl",
+    "demo": "node src/cli.mjs evaluate examples/ledger.json examples/drill-international-loss.json . && node src/cli.mjs bundle-result examples/ledger.json examples/drill-international-loss.json dist/demo-result-bundle.json . && node src/cli.mjs export-public examples/ledger.json dist/public-ledger.json",
+    "ddc:audit": "node src/ddc-audit.mjs",
+    "manifest": "node src/cli.mjs manifest RELEASE-MANIFEST.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/altrudev/RCL-DigiResi.git"
+  },
+  "homepage": "https://github.com/altrudev/RCL-DigiResi#readme"
+}

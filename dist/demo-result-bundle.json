@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "rcl-result-bundle-0.2",
+  "ledgerId": "taiwan-demo-rcl",
+  "ledgerDigest": "557f8deab588330c3fb3629f25eb8445e4dc58ce67a451c0ae27ead1559d9bb9",
+  "drillId": "drill.demo.international-loss.001",
+  "drillDigest": "e84c965bebcadbaf5a58e75a49b903232e846a61c9ffe7a2db5bb053679d5328",
+  "result": {
+    "schemaVersion": "rcl-result-0.2",
+    "drillId": "drill.demo.international-loss.001",
+    "capabilityId": "web.local-service",
+    "scenario": "international-connectivity-unavailable",
+    "verdict": "degraded",
+    "admissible": true,
+    "assurance": "evidence-verified",
+    "evaluatedAt": "2026-08-23T00:00:00Z",
+    "authority": {
+      "authorityId": "role.drill-lead",
+      "scope": "record-drill-result"
+    },
+    "steps": [
+      {
+        "index": 0,
+        "result": "demonstrated"
+      },
+      {
+        "index": 1,
+        "result": "degraded"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev.demo.web-probe",
+        "path": "examples/evidence/web-service-probe.txt",
+        "sha256": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "disclosure": "public"
+      }
+    ],
+    "evidenceVerification": [
+      {
+        "id": "ev.demo.web-probe",
+        "ok": true,
+        "expected": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "actual": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "bytes": 249
+      }
+    ],
+    "resultDigest": "6229089526f3177f5d97d523166836a759484ca10d706c922cf2a289cbc7ad5a"
+  },
+  "bundleDigest": "98e07099453717d03209232cc4f67ad604eccc4a4f47f8e6884e305dbd9d8648"
+}

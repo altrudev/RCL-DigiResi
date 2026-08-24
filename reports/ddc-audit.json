@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "rcl-ddc-audit-0.2",
+  "auditedAt": "2026-08-24T04:34:19.887Z",
+  "target": "RCL v0.2",
+  "method": "DDC structural compatibility audit + local deterministic gate",
+  "canonicalPlatformExecution": false,
+  "canonicalPlatformExecutionReason": "This audit validates DDC invariants locally. It does not claim canonical DDC Platform, HTP, Calibration Studio, or NERVE execution.",
+  "summary": {
+    "pass": 19,
+    "fail": 0,
+    "warn": 0
+  },
+  "findings": [
+    {
+      "id": "DDC-NEED-001",
+      "status": "PASS",
+      "detail": "11 explicit success criteria with bounded exclusions"
+    },
+    {
+      "id": "DDC-AUTH-001",
+      "status": "PASS",
+      "detail": "authorized scope accepted; untrusted authority denied"
+    },
+    {
+      "id": "DDC-STATE-001",
+      "status": "PASS",
+      "detail": "degraded preserved; unknown preserved; structural result remains provisional"
+    },
+    {
+      "id": "DDC-EVIDENCE-ADMISSION-001",
+      "status": "PASS",
+      "detail": "only verified evidence permits admissible verdict; invalid evidence collapses to unknown"
+    },
+    {
+      "id": "DDC-DISCLOSURE-001",
+      "status": "PASS",
+      "detail": "capability-level eligibility and field allowlist both enforced"
+    },
+    {
+      "id": "DDC-DIRECTIVE-001",
+      "status": "PASS",
+      "detail": "untrusted directive/policy/authority fields cannot cross adapter boundary"
+    },
+    {
+      "id": "DDC-AUDIT-001",
+      "status": "PASS",
+      "detail": "chain verified; head a0f857a3a8990688f3bd586be4e4f616bd4da2052cd2ea5808829156cf7cc5b6"
+    },
+    {
+      "id": "DDC-EVIDENCE-001",
+      "status": "PASS",
+      "detail": [
+        {
+          "id": "ev.demo.web-probe",
+          "ok": true,
+          "expected": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+          "actual": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+          "bytes": 249
+        }
+      ]
+    },
+    {
+      "id": "DDC-EVIDENCE-TAMPER-002",
+      "status": "PASS",
+      "detail": {
+        "expected": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "actual": "92b29223a90e5bacbf9b02c45397f0432eea8ef83fb512e2a87a374a5a3f90e0"
+      }
+    },
+    {
+      "id": "DDC-PATH-001",
+      "status": "PASS",
+      "detail": "absolute/parent evidence paths fail closed"
+    },
+    {
+      "id": "DDC-PATH-SYMLINK-002",
+      "status": "PASS",
+      "detail": "realpath containment rejects symlink escape"
+    },
+    {
+      "id": "DDC-EVIDENCE-BOUNDS-001",
+      "status": "PASS",
+      "detail": "bounded evidence size enforced"
+    },
+    {
+      "id": "DDC-OFFLINE-001",
+      "status": "PASS",
+      "detail": "zero runtime dependencies; no core network or child-process execution surface"
+    },
+    {
+      "id": "DDC-SECRET-001",
+      "status": "PASS",
+      "detail": "no common private-key/token signatures detected"
+    },
+    {
+      "id": "DDC-OUTPUT-QA-001",
+      "status": "PASS",
+      "detail": "public export sha256 9bbff56cfdb778f860e18884456652919fb8c08edcc7c9d4c1f62bf0b5f1e32b"
+    },
+    {
+      "id": "DDC-BUNDLE-QA-001",
+      "status": "PASS",
+      "detail": "result bundle sha256 98e07099453717d03209232cc4f67ad604eccc4a4f47f8e6884e305dbd9d8648"
+    },
+    {
+      "id": "DDC-RELEASE-001",
+      "status": "PASS",
+      "detail": "40 files deterministically content-addressed"
+    },
+    {
+      "id": "DDC-CLAIM-BOUNDARY-001",
+      "status": "PASS",
+      "detail": "replacement, affiliation, political-position, and synthetic-evidence boundaries explicit"
+    },
+    {
+      "id": "DDC-LICENSE-001",
+      "status": "PASS",
+      "detail": "MIT license explicit; no upstream source code imported"
+    }
+  ],
+  "warnings": []
+}

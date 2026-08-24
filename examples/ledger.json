@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "rcl-0.2",
+  "ledgerId": "taiwan-demo-rcl",
+  "capabilities": [
+    {
+      "id": "dns.domestic",
+      "name": "Domestic DNS resolution",
+      "purpose": "Resolve approved domestic service names during international disconnection",
+      "criticality": "critical",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "domestic-only",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "dns",
+        "domestic-network"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "network.domestic",
+          "class": "network",
+          "disclosure": "community"
+        },
+        {
+          "id": "operator.dns",
+          "class": "human-operator",
+          "disclosure": "protected"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "domestic-only"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "time.local",
+      "name": "Local time service",
+      "purpose": "Provide sufficient local time for certificate and coordination workflows",
+      "criticality": "high",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "local-network",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "time",
+        "power"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "power.local",
+          "class": "power",
+          "disclosure": "community"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "domestic-only"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "tls.local",
+      "name": "Local TLS verification",
+      "purpose": "Maintain trustworthy local HTTPS verification",
+      "criticality": "high",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "conditional",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "time",
+        "certificate"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "time.local",
+          "class": "time",
+          "disclosure": "community"
+        },
+        {
+          "id": "pki.material",
+          "class": "certificate-material",
+          "disclosure": "protected"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "domestic-only"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "auth.local",
+      "name": "Local authentication",
+      "purpose": "Authenticate authorized operators without foreign control-plane dependency",
+      "criticality": "critical",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "conditional",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "protected",
+      "publicDependencyClasses": [
+        "identity",
+        "storage",
+        "time"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "identity.store",
+          "class": "identity",
+          "disclosure": "protected"
+        },
+        {
+          "id": "time.local",
+          "class": "time",
+          "disclosure": "community"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "domestic-only"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": false
+    },
+    {
+      "id": "web.local-service",
+      "name": "Local web service",
+      "purpose": "Serve essential information over domestic/local connectivity",
+      "criticality": "critical",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "domestic-only",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "dns",
+        "tls",
+        "auth",
+        "compute",
+        "storage"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "dns.domestic",
+          "class": "dns",
+          "disclosure": "community"
+        },
+        {
+          "id": "tls.local",
+          "class": "tls",
+          "disclosure": "community"
+        },
+        {
+          "id": "auth.local",
+          "class": "auth",
+          "disclosure": "protected"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "domestic-only"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "package.recovery",
+      "name": "Package/software recovery",
+      "purpose": "Restore approved software from locally retained artifacts",
+      "criticality": "medium",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "offline-cache",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "artifact-cache",
+        "integrity"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "artifact.local-mirror",
+          "class": "artifact-cache",
+          "disclosure": "protected"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "fully-offline"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "mesh.messages",
+      "name": "Mesh messaging",
+      "purpose": "Exchange short messages when conventional Internet is unavailable",
+      "criticality": "high",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "radio-mesh",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "community",
+      "publicDependencyClasses": [
+        "radio",
+        "power",
+        "operator"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "mesh.nodes",
+          "class": "radio",
+          "disclosure": "protected"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "local-internet-unavailable",
+        "fully-offline"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    },
+    {
+      "id": "handbook.offline",
+      "name": "Offline emergency handbook",
+      "purpose": "Provide locally cached resilience guidance without network access",
+      "criticality": "high",
+      "status": "candidate",
+      "version": "demo-1",
+      "offlineCapability": "fully-offline",
+      "resilienceTier": "unverified",
+      "lastTestedAt": null,
+      "confidence": "unknown",
+      "disclosure": "public",
+      "publicDependencyClasses": [
+        "local-cache",
+        "device-power"
+      ],
+      "publicEvidenceRefs": [],
+      "dependencies": [
+        {
+          "id": "device.power",
+          "class": "power",
+          "disclosure": "public"
+        }
+      ],
+      "operatingModes": [
+        "normal",
+        "international-disconnected",
+        "fully-offline"
+      ],
+      "authorities": [
+        {
+          "authorityId": "role.drill-lead",
+          "scopes": [
+            "record-drill-result"
+          ]
+        }
+      ],
+      "publicSummary": true
+    }
+  ]
+}
