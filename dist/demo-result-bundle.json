@@ -1,29 +1,43 @@
 {
-  "schemaVersion": "rcl-result-bundle-0.2",
+  "schemaVersion": "rcl-result-bundle-0.3",
   "ledgerId": "taiwan-demo-rcl",
-  "ledgerDigest": "557f8deab588330c3fb3629f25eb8445e4dc58ce67a451c0ae27ead1559d9bb9",
+  "ledgerDigest": "9f8d8a4442eb23bdbb6cb3d0663b828ad3101b175a0c0e86a181720323ebf29e",
+  "scenarioCatalogDigest": "f006fb019786a2bcc4ff0b7bdb25f2a78614bbcfe2fae25fb7e76b5b3135a41c",
   "drillId": "drill.demo.international-loss.001",
-  "drillDigest": "e84c965bebcadbaf5a58e75a49b903232e846a61c9ffe7a2db5bb053679d5328",
+  "drillDigest": "abfdaf8db43e03152bef74506c87e32dc5cbd9a0cb0744a36a61999e4a6ad08c",
   "result": {
-    "schemaVersion": "rcl-result-0.2",
+    "schemaVersion": "rcl-result-0.3",
     "drillId": "drill.demo.international-loss.001",
     "capabilityId": "web.local-service",
-    "scenario": "international-connectivity-unavailable",
+    "scenarioRef": {
+      "scenarioId": "international-connectivity-unavailable",
+      "version": "1.0.0",
+      "scenarioDigest": "c4ac540d7d762864483293e16bd0139344d62ed0fb4e92de28bf6611ea9424af"
+    },
+    "scenarioName": "International connectivity unavailable",
     "verdict": "degraded",
     "admissible": true,
     "assurance": "evidence-verified",
     "evaluatedAt": "2026-08-23T00:00:00Z",
     "authority": {
       "authorityId": "role.drill-lead",
-      "scope": "record-drill-result"
+      "scope": "record-drill-result",
+      "grantDigest": "c1721c0369655be5f8e175bea995b91c0bfd63ffbd31ffbc07fd7f6901398e41"
+    },
+    "safety": {
+      "boundedToScenario": true,
+      "stopConditionTriggered": false,
+      "executionStopped": false
     },
     "steps": [
       {
         "index": 0,
+        "injectionId": "inject.international-link-loss",
         "result": "demonstrated"
       },
       {
         "index": 1,
+        "injectionId": "inject.foreign-auth-block",
         "result": "degraded"
       }
     ],
@@ -44,7 +58,7 @@
         "bytes": 249
       }
     ],
-    "resultDigest": "6229089526f3177f5d97d523166836a759484ca10d706c922cf2a289cbc7ad5a"
+    "resultDigest": "f58da837f5cddd338c569986bc6ab3c9fd90b7250185923145a2fdb2d34f7e39"
   },
-  "bundleDigest": "98e07099453717d03209232cc4f67ad604eccc4a4f47f8e6884e305dbd9d8648"
+  "bundleDigest": "0da9d38fe3d7013c00683004dece17f12f2bef76e49ccb8b370e45f59b549de7"
 }

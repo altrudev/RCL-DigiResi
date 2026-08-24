@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "rcl-evidence-bundle-0.3",
+  "disclosure": "public",
+  "items": [
+    {
+      "id": "ev.demo.web-probe",
+      "path": "examples/evidence/web-service-probe.txt",
+      "sha256": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+      "bytes": 249,
+      "disclosure": "public",
+      "contentBase64": "UkNMIGRlbW8gZXZpZGVuY2UKU2NlbmFyaW86IGludGVybmF0aW9uYWwgY29ubmVjdGl2aXR5IHVuYXZhaWxhYmxlOyBkb21lc3RpYyBjb25uZWN0aXZpdHkgcmV0YWluZWQuCk9ic2VydmVkIGxvY2FsIHdlYiBzZXJ2aWNlIHN0YXRlOiBhdmFpbGFibGUuClRoaXMgZmlsZSBpcyBzeW50aGV0aWMgZGVtb25zdHJhdGlvbiBldmlkZW5jZSwgbm90IGEgY2xhaW0gYWJvdXQgYW55IHJlYWwgZzB2IG9yIFRhaXdhbiBpbmZyYXN0cnVjdHVyZS4K"
+    }
+  ],
+  "bundleDigest": "0db36a38eb016bbddbe2b189735802a3f18f1b40cff2cd15fdd60b6670d80fbd"
+}

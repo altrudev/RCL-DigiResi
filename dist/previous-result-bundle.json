@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "rcl-result-bundle-0.3",
+  "ledgerId": "taiwan-demo-rcl",
+  "ledgerDigest": "9f8d8a4442eb23bdbb6cb3d0663b828ad3101b175a0c0e86a181720323ebf29e",
+  "scenarioCatalogDigest": "f006fb019786a2bcc4ff0b7bdb25f2a78614bbcfe2fae25fb7e76b5b3135a41c",
+  "drillId": "drill.demo.international-loss.000",
+  "drillDigest": "6a8ebe159d5bea706e5f17cd5153f9a463d7d5e69220229b7a07f399557f7d5d",
+  "result": {
+    "schemaVersion": "rcl-result-0.3",
+    "drillId": "drill.demo.international-loss.000",
+    "capabilityId": "web.local-service",
+    "scenarioRef": {
+      "scenarioId": "international-connectivity-unavailable",
+      "version": "1.0.0",
+      "scenarioDigest": "c4ac540d7d762864483293e16bd0139344d62ed0fb4e92de28bf6611ea9424af"
+    },
+    "scenarioName": "International connectivity unavailable",
+    "verdict": "failed",
+    "admissible": true,
+    "assurance": "evidence-verified",
+    "evaluatedAt": "2026-08-22T00:00:00Z",
+    "authority": {
+      "authorityId": "role.drill-lead",
+      "scope": "record-drill-result",
+      "grantDigest": "c1721c0369655be5f8e175bea995b91c0bfd63ffbd31ffbc07fd7f6901398e41"
+    },
+    "safety": {
+      "boundedToScenario": true,
+      "stopConditionTriggered": false,
+      "executionStopped": false
+    },
+    "steps": [
+      {
+        "index": 0,
+        "injectionId": "inject.international-link-loss",
+        "result": "demonstrated"
+      },
+      {
+        "index": 1,
+        "injectionId": "inject.foreign-auth-block",
+        "result": "failed",
+        "reason": "expected degraded, observed failed"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev.demo.web-probe",
+        "path": "examples/evidence/web-service-probe.txt",
+        "sha256": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "disclosure": "public"
+      }
+    ],
+    "evidenceVerification": [
+      {
+        "id": "ev.demo.web-probe",
+        "ok": true,
+        "expected": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "actual": "bb5850bce31d60146245e7b43c5ab8c0bbad5d765046c9e16d2c33aee5baafbe",
+        "bytes": 249
+      }
+    ],
+    "resultDigest": "c1afe48cc5124620c386e686259fc0d75c4579227380b2dd025e04cc34a6bbe2"
+  },
+  "bundleDigest": "6f652cd664395d5e956abca9e81730d7881d4b3bf1be5138ae9edadcd665871b"
+}

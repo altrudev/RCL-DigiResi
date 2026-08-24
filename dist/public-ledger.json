@@ -1,5 +1,6 @@
 {
-  "schemaVersion": "rcl-0.2",
+  "schemaVersion": "rcl-0.3",
+  "projectionVersion": "rcl-public-projection-0.3",
   "ledgerId": "taiwan-demo-rcl",
   "generatedFrom": "taiwan-demo-rcl",
   "disclosure": "public",

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "rcl-scenario-catalog-0.3",
+  "catalogId": "rcl.core.scenarios",
+  "scenarios": [
+    {
+      "scenarioId": "international-connectivity-unavailable",
+      "version": "1.0.0",
+      "name": "International connectivity unavailable",
+      "preconditions": [
+        {
+          "id": "pre.domestic-network",
+          "statement": "Domestic/local connectivity required by the target remains available at drill start."
+        },
+        {
+          "id": "pre.rollback",
+          "statement": "Operators have an approved recovery path and may stop the drill immediately."
+        }
+      ],
+      "injectedFailures": [
+        {
+          "id": "inject.international-link-loss",
+          "event": "international-link-loss",
+          "expectedState": "available"
+        },
+        {
+          "id": "inject.foreign-auth-block",
+          "event": "foreign-auth-dependency-blocked",
+          "expectedState": "degraded"
+        }
+      ],
+      "stopConditions": [
+        {
+          "id": "stop.unplanned-impact",
+          "statement": "Stop if the drill affects undeclared systems or real users."
+        },
+        {
+          "id": "stop.operator-control-loss",
+          "statement": "Stop if the authorized operator loses deterministic recovery control."
+        }
+      ],
+      "recoveryCriteria": [
+        {
+          "id": "recover.normal-routing",
+          "statement": "Restore normal routing and verify the pre-drill service state."
+        },
+        {
+          "id": "recover.audit-complete",
+          "statement": "Record evidence and close the drill transition chain."
+        }
+      ],
+      "safetyBounds": {
+        "maxDurationSeconds": 900,
+        "networkScope": "declared-test-targets-only",
+        "prohibitedActions": [
+          "credential destruction",
+          "irreversible data mutation",
+          "undeclared production traffic disruption"
+        ]
+      },
+      "scenarioDigest": "c4ac540d7d762864483293e16bd0139344d62ed0fb4e92de28bf6611ea9424af"
+    }
+  ]
+}

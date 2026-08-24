@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "rcl-replay-comparison-0.3",
+  "ledgerId": "taiwan-demo-rcl",
+  "capabilityId": "web.local-service",
+  "scenarioRef": {
+    "scenarioId": "international-connectivity-unavailable",
+    "version": "1.0.0",
+    "scenarioDigest": "c4ac540d7d762864483293e16bd0139344d62ed0fb4e92de28bf6611ea9424af"
+  },
+  "previous": {
+    "bundleDigest": "6f652cd664395d5e956abca9e81730d7881d4b3bf1be5138ae9edadcd665871b",
+    "verdict": "failed",
+    "admissible": true,
+    "evaluatedAt": "2026-08-22T00:00:00Z"
+  },
+  "current": {
+    "bundleDigest": "0da9d38fe3d7013c00683004dece17f12f2bef76e49ccb8b370e45f59b549de7",
+    "verdict": "degraded",
+    "admissible": true,
+    "evaluatedAt": "2026-08-23T00:00:00Z"
+  },
+  "delta": "improved",
+  "historicalTruthPromoted": false,
+  "currentAuthorityDerivedFromHistory": false,
+  "comparisonDigest": "ee0b9d844360c5e0b3c776eb8d78045382c7e995e08251dae0d23ace9dc1616a"
+}

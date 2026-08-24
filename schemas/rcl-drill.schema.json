@@ -1,17 +1,9 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://altru.dev/schemas/rcl-drill-0.2.json",
-  "title": "RCL Drill",
-  "type": "object",
-  "required": ["schemaVersion","drillId","capabilityId","scenario","authority","transitions","evidence"],
-  "properties": {
-    "schemaVersion":{"const":"rcl-drill-0.2"},
-    "drillId":{"type":"string"},
-    "capabilityId":{"type":"string"},
-    "scenario":{"type":"string","minLength":1},
-    "authority":{"type":"object"},
-    "transitions":{"type":"array","minItems":1},
-    "evidence":{"type":"array"}
-  },
-  "additionalProperties": true
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://altru.dev/schemas/rcl-drill-0.3.json",
+  "title":"RCL Drill",
+  "type":"object",
+  "required":["schemaVersion","drillId","capabilityId","scenarioRef","observedAt","authority","safety","transitions","evidence"],
+  "properties":{"schemaVersion":{"const":"rcl-drill-0.3"},"drillId":{"type":"string"},"capabilityId":{"type":"string"},"scenarioRef":{"type":"object"},"observedAt":{"type":"string"},"authority":{"type":"object"},"safety":{"type":"object"},"transitions":{"type":"array","minItems":1},"evidence":{"type":"array"}},
+  "additionalProperties":true
 }

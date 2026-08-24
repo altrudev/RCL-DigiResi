@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://altru.dev/schemas/rcl-scenario-catalog-0.3.json",
+  "title":"RCL Scenario Catalog",
+  "type":"object",
+  "required":["schemaVersion","catalogId","scenarios"],
+  "properties":{"schemaVersion":{"const":"rcl-scenario-catalog-0.3"},"catalogId":{"type":"string"},"scenarios":{"type":"array","minItems":1}},
+  "additionalProperties":true
+}

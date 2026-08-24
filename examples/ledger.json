@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "rcl-0.2",
+  "schemaVersion": "rcl-0.3",
   "ledgerId": "taiwan-demo-rcl",
   "capabilities": [
     {
@@ -36,15 +36,8 @@
         "international-disconnected",
         "domestic-only"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "time.local",
@@ -75,15 +68,8 @@
         "international-disconnected",
         "domestic-only"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "tls.local",
@@ -119,15 +105,8 @@
         "international-disconnected",
         "domestic-only"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "auth.local",
@@ -164,15 +143,8 @@
         "international-disconnected",
         "domestic-only"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": false
+      "publicSummary": false,
+      "communitySummary": false
     },
     {
       "id": "web.local-service",
@@ -216,15 +188,8 @@
         "international-disconnected",
         "domestic-only"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "package.recovery",
@@ -255,15 +220,8 @@
         "international-disconnected",
         "fully-offline"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "mesh.messages",
@@ -295,15 +253,8 @@
         "local-internet-unavailable",
         "fully-offline"
       ],
-      "authorities": [
-        {
-          "authorityId": "role.drill-lead",
-          "scopes": [
-            "record-drill-result"
-          ]
-        }
-      ],
-      "publicSummary": true
+      "publicSummary": true,
+      "communitySummary": true
     },
     {
       "id": "handbook.offline",
@@ -334,15 +285,112 @@
         "international-disconnected",
         "fully-offline"
       ],
-      "authorities": [
+      "publicSummary": true,
+      "communitySummary": true
+    }
+  ],
+  "authorityRegistry": [
+    {
+      "authorityId": "role.drill-lead",
+      "name": "Authorized drill lead",
+      "grants": [
         {
-          "authorityId": "role.drill-lead",
+          "capabilityId": "dns.domestic",
           "scopes": [
             "record-drill-result"
-          ]
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "a364c5fd36667feb90e85d68b34d9eae9fdd917dcb3a598c4c7ffad431985802"
+        },
+        {
+          "capabilityId": "time.local",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "3ca0ce01ec4a13c77cc2bd47227db350413a016b59684354e1be4461062ed3b0"
+        },
+        {
+          "capabilityId": "tls.local",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "f5b7f0900f277e8a03db77610fdd785640e16ef57af91680a80cfa687a137819"
+        },
+        {
+          "capabilityId": "auth.local",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "bcc0ff594aad1b7179727959213d32ee2101e71a57f7166bc59e93551714df27"
+        },
+        {
+          "capabilityId": "web.local-service",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "c1721c0369655be5f8e175bea995b91c0bfd63ffbd31ffbc07fd7f6901398e41"
+        },
+        {
+          "capabilityId": "package.recovery",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "1b5d5df9b4941ee3d48b195d8c14667d416e098d451eb8a222973759697c9b5f"
+        },
+        {
+          "capabilityId": "mesh.messages",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "e2ef38f176d1bce9fda84d8af37ef39df999fc429039645828033daca4815e69"
+        },
+        {
+          "capabilityId": "handbook.offline",
+          "scopes": [
+            "record-drill-result"
+          ],
+          "validFrom": "2026-01-01T00:00:00Z",
+          "validUntil": null,
+          "constraints": {
+            "purpose": "bounded resilience drills only"
+          },
+          "grantDigest": "481231a3bb70200ae1cd09b6b0948484668cd6c8dffc98b4dfebba3b2f59730e"
         }
-      ],
-      "publicSummary": true
+      ]
     }
   ]
 }

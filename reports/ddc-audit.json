@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "rcl-ddc-audit-0.2",
-  "auditedAt": "2026-08-24T04:43:48.818Z",
-  "target": "RCL v0.2",
+  "schemaVersion": "rcl-ddc-audit-0.3",
+  "auditedAt": "2026-08-24T05:15:52.070Z",
+  "target": "RCL v0.3",
   "method": "DDC structural compatibility audit + local deterministic gate",
   "canonicalPlatformExecution": false,
-  "canonicalPlatformExecutionReason": "This audit validates DDC invariants locally. It does not claim canonical DDC Platform, HTP, Calibration Studio, or NERVE execution.",
+  "canonicalPlatformExecutionReason": "This environment runs Node 22 while the canonical DDC Platform local validation requires Node 24+. This audit validates DDC invariants locally and does not claim DDC Platform, HTP, Calibration Studio, or NERVE execution.",
   "summary": {
-    "pass": 19,
+    "pass": 28,
     "fail": 0,
     "warn": 0
   },
@@ -14,27 +14,57 @@
     {
       "id": "DDC-NEED-001",
       "status": "PASS",
-      "detail": "11 explicit success criteria with bounded exclusions"
+      "detail": "15 explicit success criteria with bounded exclusions"
     },
     {
-      "id": "DDC-AUTH-001",
+      "id": "DDC-SCENARIO-001",
       "status": "PASS",
-      "detail": "authorized scope accepted; untrusted authority denied"
+      "detail": "scenario ID/version/digest binding enforced"
+    },
+    {
+      "id": "DDC-SCENARIO-SEMANTICS-002",
+      "status": "PASS",
+      "detail": "drill cannot redefine injected event/expected state"
+    },
+    {
+      "id": "DDC-SAFETY-001",
+      "status": "PASS",
+      "detail": "stop condition fails closed and preserves unknown capability state"
+    },
+    {
+      "id": "DDC-AUTH-REGISTRY-001",
+      "status": "PASS",
+      "detail": "authority registry is separate; unknown authority denied"
+    },
+    {
+      "id": "DDC-AUTH-DIGEST-002",
+      "status": "PASS",
+      "detail": "authority grants are content-addressed"
+    },
+    {
+      "id": "DDC-AUTH-SIGNATURE-003",
+      "status": "PASS",
+      "detail": "optional Ed25519 grant signatures verify and tampering fails closed"
     },
     {
       "id": "DDC-STATE-001",
       "status": "PASS",
-      "detail": "degraded preserved; unknown preserved; structural result remains provisional"
+      "detail": "degraded preserved; unknown preserved; structural result provisional"
     },
     {
       "id": "DDC-EVIDENCE-ADMISSION-001",
       "status": "PASS",
-      "detail": "only verified evidence permits admissible verdict; invalid evidence collapses to unknown"
+      "detail": "only verified evidence permits admissible verdict"
     },
     {
-      "id": "DDC-DISCLOSURE-001",
+      "id": "DDC-DISCLOSURE-PUBLIC-001",
       "status": "PASS",
-      "detail": "capability-level eligibility and field allowlist both enforced"
+      "detail": "public projection suppresses protected existence, dependencies, and authority"
+    },
+    {
+      "id": "DDC-DISCLOSURE-COMMUNITY-002",
+      "status": "PASS",
+      "detail": "community projection exposes bounded detail without protected data"
     },
     {
       "id": "DDC-DIRECTIVE-001",
@@ -83,6 +113,21 @@
       "detail": "bounded evidence size enforced"
     },
     {
+      "id": "DDC-EVIDENCE-EXCHANGE-001",
+      "status": "PASS",
+      "detail": "portable evidence bundle 0db36a38eb016bbddbe2b189735802a3f18f1b40cff2cd15fdd60b6670d80fbd verified and imported"
+    },
+    {
+      "id": "DDC-EVIDENCE-EXCHANGE-TAMPER-002",
+      "status": "PASS",
+      "detail": "bundle/content tampering fails closed"
+    },
+    {
+      "id": "DDC-REPLAY-001",
+      "status": "PASS",
+      "detail": "replay comparison reports delta without temporal authority promotion"
+    },
+    {
       "id": "DDC-OFFLINE-001",
       "status": "PASS",
       "detail": "zero runtime dependencies; no core network or child-process execution surface"
@@ -95,17 +140,20 @@
     {
       "id": "DDC-OUTPUT-QA-001",
       "status": "PASS",
-      "detail": "public export sha256 9bbff56cfdb778f860e18884456652919fb8c08edcc7c9d4c1f62bf0b5f1e32b"
+      "detail": {
+        "public": "e99676ca94dc15e2832ce8ed90e2cdd632e0366de7fd98be3084d9140296dae5",
+        "community": "a68d52d3deb2f82de3a86c6a816c50f47f5ceff496f9e60deb9ce88c53ca12e4"
+      }
     },
     {
       "id": "DDC-BUNDLE-QA-001",
       "status": "PASS",
-      "detail": "result bundle sha256 98e07099453717d03209232cc4f67ad604eccc4a4f47f8e6884e305dbd9d8648"
+      "detail": "result bundle sha256 0da9d38fe3d7013c00683004dece17f12f2bef76e49ccb8b370e45f59b549de7"
     },
     {
       "id": "DDC-RELEASE-001",
       "status": "PASS",
-      "detail": "40 files deterministically content-addressed"
+      "detail": "52 files deterministically content-addressed"
     },
     {
       "id": "DDC-CLAIM-BOUNDARY-001",

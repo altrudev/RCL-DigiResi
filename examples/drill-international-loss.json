@@ -1,21 +1,33 @@
 {
-  "schemaVersion": "rcl-drill-0.2",
+  "schemaVersion": "rcl-drill-0.3",
   "drillId": "drill.demo.international-loss.001",
   "capabilityId": "web.local-service",
-  "scenario": "international-connectivity-unavailable",
+  "scenarioRef": {
+    "scenarioId": "international-connectivity-unavailable",
+    "version": "1.0.0",
+    "scenarioDigest": "c4ac540d7d762864483293e16bd0139344d62ed0fb4e92de28bf6611ea9424af"
+  },
   "observedAt": "2026-08-23T00:00:00Z",
   "authority": {
     "authorityId": "role.drill-lead",
-    "scope": "record-drill-result"
+    "scope": "record-drill-result",
+    "grantDigest": "c1721c0369655be5f8e175bea995b91c0bfd63ffbd31ffbc07fd7f6901398e41"
+  },
+  "safety": {
+    "boundedToScenario": true,
+    "stopConditionTriggered": false,
+    "executionStopped": false
   },
   "transitions": [
     {
+      "injectionId": "inject.international-link-loss",
       "from": "normal",
       "event": "international-link-loss",
       "expectedState": "available",
       "observedState": "available"
     },
     {
+      "injectionId": "inject.foreign-auth-block",
       "from": "available",
       "event": "foreign-auth-dependency-blocked",
       "expectedState": "degraded",

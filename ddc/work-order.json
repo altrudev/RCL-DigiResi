@@ -1,18 +1,22 @@
 {
-  "schemaVersion":"rcl-ddc-work-order-0.2",
-  "need":"Advance an independent offline-first governed resilience capability and drill ledger that can interoperate with DigiResiThon-style projects without assuming upstream authority or affiliation.",
+  "schemaVersion":"rcl-ddc-work-order-0.3",
+  "need":"Advance an independent offline-first governed resilience capability and drill ledger with versioned scenarios, portable authority, controlled community disclosure, disconnected evidence exchange, and replay comparison without assuming upstream authority or affiliation.",
   "authority":{
     "owner":"local maintainer",
-    "scope":["develop-independent-tool","run-local-tests","create-audit-report","prepare-repository"],
-    "excludes":["modify-g0v-systems","claim-upstream-endorsement","claim-political-alignment","publish-sensitive-topology","claim-real-world-drill-success"]
+    "scope":["develop-independent-tool","run-local-tests","create-audit-report","prepare-repository","publish-own-repository"],
+    "excludes":["modify-g0v-systems","claim-upstream-endorsement","claim-political-alignment","publish-sensitive-topology","claim-real-world-drill-success","promote-historical-success-to-current-truth"]
   },
   "successCriteria":[
-    "ledger and drill validate locally without network access",
-    "unauthorized drill assertions fail closed",
+    "ledger, scenario catalog, and drill validate locally without network access",
+    "drills are cryptographically bound to a versioned scenario definition",
+    "scenario safety-stop semantics fail closed",
+    "authority grants are separated from capability records and content-addressed",
+    "optional signed authority grants are verifiable",
     "unverified evidence cannot yield an admissible resilience verdict",
-    "protected capability existence is hidden unless public summary is explicitly authorized",
-    "evidence traversal and symlink escape fail closed",
-    "evidence tampering is detectable",
+    "public and community projections independently suppress protected capability existence and dependencies",
+    "evidence traversal, symlink escape, oversize payloads, and bundle tampering fail closed",
+    "portable evidence bundles support disconnected export/import without authority promotion",
+    "drill replay comparison never converts historical state into current truth or authority",
     "audit history tampering is detectable",
     "scanner and handbook imports remain evidence/reference-only",
     "result bundles are content-addressed and deterministic",
