@@ -1,6 +1,6 @@
 # RCL v0.2 — DDC compatibility audit
 
-Audited: 2026-08-24T04:34:19.887Z
+Audited: 2026-08-24T04:43:48.818Z
 
 **PASS 19 / FAIL 0 / WARN 0**
 

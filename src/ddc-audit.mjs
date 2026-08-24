@@ -210,5 +210,10 @@ const md=[
   ...(warnings.length?['', '## Warnings','',...warnings.map(w=>`- **${w.id}** — ${w.detail}`)]:[])
 ].join('\n');
 await writeFile('reports/DDC-AUDIT.md',md+'\n');
+// The audit reports contain the audit timestamp, so writing them changes the release state.
+// Refresh the manifest as the final persistence transition so a completed audit leaves the
+// repository in a self-consistent, immediately verifiable state.
+const postAuditManifest = await buildReleaseManifest('.');
+await writeFile('RELEASE-MANIFEST.json',JSON.stringify(postAuditManifest,null,2)+'\n');
 console.log(JSON.stringify(report.summary));
 if(failures.length) process.exitCode=1;

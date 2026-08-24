@@ -11,6 +11,7 @@
 - Added explicit upstream affiliation and political-position claim boundaries.
 - Adopted MIT licensing for contribution compatibility.
 - Expanded local test gate to 21 tests and DDC compatibility audit to 19 checks.
+- DDC audit now refreshes the release manifest after writing timestamped reports, leaving the post-audit tree verifiable.
 
 ## 0.1.0 — 2026-08-23
 

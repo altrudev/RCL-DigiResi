@@ -9,8 +9,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "4cc2acb26767fe2ddfcacf13ccf0ff3cbc2e1d343e5b2ce8ae34db7ca91ac562",
-      "bytes": 792
+      "sha256": "3f8b793d1f64b329b303879b224411793d1e83f2c9c4e55356feb3101b9e926d",
+      "bytes": 914
     },
     {
       "path": "CONTRIBUTING.md",
@@ -124,12 +124,12 @@
     },
     {
       "path": "reports/DDC-AUDIT.md",
-      "sha256": "06d6cfbd9a47cfba54349566d9e86afb7f2579736a58f6dd458a3aff93241305",
+      "sha256": "6c043c2b0e472f8c4d6a3b83da997cfed2c5872bff2aea3085ee0eaac0bf59fb",
       "bytes": 2028
     },
     {
       "path": "reports/ddc-audit.json",
-      "sha256": "31f28664236b8716aac63152683be8a84bcb0f4f33d08d56ec4364c9cf58f64b",
+      "sha256": "697fe892a0b875f00f8e7745ffd318ab053cc1be9eab897c0f0e87998329bd16",
       "bytes": 3741
     },
     {
@@ -159,8 +159,8 @@
     },
     {
       "path": "src/ddc-audit.mjs",
-      "sha256": "3314d76db2a4ffffc0e95f8deb2ecaf408262164a6eff060fd1db2bdbd9daea7",
-      "bytes": 11922
+      "sha256": "2b6a9a92e7e9d4bdb032f844440a046861a2ef3f1d3b6cff91bb4418909917f1",
+      "bytes": 12320
     },
     {
       "path": "src/evaluate.mjs",
